@@ -16,3 +16,6 @@ Status: proposta inicial, pendente de revisão e aprovação no fluxo AI-DLC/Kir
 
 ## Segurança
 Usar IDs e valores inteiramente fictícios. Não armazenar segredos no código. Em produção, exigir controles de identidade, autorização por conta, criptografia, auditoria e revisão de segurança.
+
+## Implementação local para demonstração
+Foi adicionada uma API Spring Boot com armazenamento em memória para permitir execução e chamadas locais no IntelliJ. A implementação não movimenta saldo, não persiste dados e não oferece autenticação; serve apenas como demonstração acadêmica. Esta mudança de execução local não representa aprovação interativa do AI-DLC/Kiro.
