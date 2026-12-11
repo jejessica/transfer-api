@@ -39,12 +39,14 @@ O rascunho descreve criação e consulta de transferências, validação de valo
 
 ## Estado deste diretório
 
-- Há um repositório Git local recém-inicializado, ainda sem commits.
-- Não há remoto GitHub configurado.
-- GitHub CLI está instalado, mas a autenticação local está inválida e precisa ser refeita.
-- O comando `kiro` não foi encontrado no PATH durante a verificação inicial. Isso não prova que o aplicativo não esteja instalado; confirme abrindo o Kiro no computador.
-- Os arquivos existentes em `aidlc/`, `.kiro/` e `src/` são material de preparação/rascunho. Nenhuma execução interativa do `/aidlc` ou aprovação de etapa foi confirmada até este registro.
+- O projeto está no repositório público `https://github.com/jejessica/transfer-api`, na branch `main`; o commit da API local foi enviado, conforme confirmação do GitHub pelo usuário.
+- A API Spring Boot local foi executada no IntelliJ e uma criação de transferência fictícia foi confirmada com resposta `PENDING`. O armazenamento é em memória e os dados desaparecem quando o processo para.
+- O Kiro não foi encontrado no PATH, menu Iniciar, diretórios usuais de instalação nem registro de aplicativos deste ambiente.
+- O guia/anexo citado na atividade não foi encontrado nas pastas do projeto ou nos documentos usuais pesquisados.
+- Nenhuma execução interativa de `/aidlc`, resposta a perguntas reais ou aprovação de etapa foi confirmada. Os arquivos em `aidlc/` e `.kiro/` continuam sendo preparação/rascunhos e instruções para o fluxo.
+- A última consulta local indicou sessão GitHub CLI inválida e falha de resolução de `github.com`; portanto, novas atualizações não podem ser enviadas por esta sessão até a conectividade/autenticação voltar.
+- A conferência em janela anônima sem login e a colagem da URL na tarefa ainda não foram confirmadas.
 
 ## Próxima ação
 
-Consulte `aidlc/EXECUTION.md` para o roteiro de conclusão. Atualize este contexto após executar o Kiro e depois de publicar e verificar o repositório.
+Consulte `aidlc/EXECUTION.md`. Para completar fielmente a atividade, é necessário disponibilizar o Kiro e o guia, executar o fluxo e registrar os artefatos reais; depois, enviar as atualizações ao GitHub, conferir em janela anônima e colar a URL na tarefa.
