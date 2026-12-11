@@ -1,6 +1,6 @@
 # API de transferência entre contas
 
-Projeto acadêmico para explorar uma API REST de transferências fictícias usando AI-DLC e Kiro. O código é uma demonstração local em memória; não movimenta dinheiro e não se destina a uso bancário real.
+Projeto acadêmico para explorar uma API REST de transferências fictícias usando AI-DLC e Kiro. A API movimenta apenas saldos fictícios em memória; nenhum dinheiro real é movimentado e a solução não se destina a uso bancário real.
 
 ## Executar no IntelliJ IDEA
 
@@ -13,15 +13,17 @@ Não é necessária extensão. O IntelliJ inclui suporte a Java e Maven; na prim
 
 ## Endpoints
 
-- `POST /transfers` cria uma transferência. Envie o cabeçalho `Idempotency-Key` e um JSON com `sourceAccountId`, `destinationAccountId` e `amount`.
+- `POST /transfers` aceita uma transferência e retorna `202 Accepted` com estado inicial `PENDING`. Envie o cabeçalho `Idempotency-Key` e um JSON com `sourceAccountId`, `destinationAccountId` e `amount`.
 - `GET /transfers/{id}` consulta uma transferência pelo UUID retornado na criação.
+
+O processamento é assíncrono. Consulte o `GET` para ver `COMPLETED` ou `REJECTED`. As contas fictícias pré-carregadas são `ACC-001`, `ACC-002` e `ACC-003`; o valor permitido é de R$ 0,01 a R$ 10.000,00.
 
 Exemplo de corpo:
 
 ```json
 {
-  "sourceAccountId": "DEMO-001",
-  "destinationAccountId": "DEMO-002",
+  "sourceAccountId": "ACC-001",
+  "destinationAccountId": "ACC-002",
   "amount": 10.00
 }
 ```
@@ -34,7 +36,7 @@ Exemplo de criação usando `curl`:
 curl -i -X POST http://localhost:8080/transfers \
   -H "Content-Type: application/json" \
   -H "Idempotency-Key: demo-request-001" \
-  -d '{"sourceAccountId":"DEMO-001","destinationAccountId":"DEMO-002","amount":10.00}'
+  -d '{"sourceAccountId":"ACC-001","destinationAccountId":"ACC-002","amount":10.00}'
 ```
 
 Copie o `id` UUID da resposta para consultar a transferência com `GET /transfers/{id}`.

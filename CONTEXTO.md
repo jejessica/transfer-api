@@ -21,9 +21,9 @@ Preparar um projeto acadêmico que demonstre uma API REST de transferência entr
 - O diretório `sources/`, caso esteja presente no projeto pai com materiais de referência, é somente para leitura. Não altere arquivos nele.
 - O anexo mencionado no enunciado não foi localizado nesta pasta. Se ele estiver em outro lugar, usar suas instruções como referência antes de executar o fluxo.
 
-## Escopo ilustrativo
+## Escopo aprovado no AI-DLC
 
-O rascunho descreve criação e consulta de transferências, validação de valor positivo, origem diferente do destino, disponibilidade das contas e saldo, idempotência, consistência transacional e trilha de auditoria. Esses pontos ainda devem ser confirmados pelo fluxo AI-DLC.
+API fictícia com criação assíncrona e consulta de transferências, limites de R$ 0,01 a R$ 10.000,00, contas de demonstração pré-carregadas, idempotência e débito/crédito atômicos em memória. As respostas e aprovações de Requirements e Design estão registradas em `aidlc/`; detalhes de implementação e testes estão em `aidlc/implementation/implementation.md`.
 
 ## Fluxo de trabalho da atividade
 
@@ -41,12 +41,13 @@ O rascunho descreve criação e consulta de transferências, validação de valo
 
 - O projeto está no repositório público `https://github.com/jejessica/transfer-api`, na branch `main`; o commit da API local foi enviado, conforme confirmação do GitHub pelo usuário.
 - A API Spring Boot local foi executada no IntelliJ e uma criação de transferência fictícia foi confirmada com resposta `PENDING`. O armazenamento é em memória e os dados desaparecem quando o processo para.
-- O Kiro não foi encontrado no PATH, menu Iniciar, diretórios usuais de instalação nem registro de aplicativos deste ambiente.
-- O guia/anexo citado na atividade não foi encontrado nas pastas do projeto ou nos documentos usuais pesquisados.
-- Nenhuma execução interativa de `/aidlc`, resposta a perguntas reais ou aprovação de etapa foi confirmada. Os arquivos em `aidlc/` e `.kiro/` continuam sendo preparação/rascunhos e instruções para o fluxo.
-- A última consulta local indicou sessão GitHub CLI inválida e falha de resolução de `github.com`; portanto, novas atualizações não podem ser enviadas por esta sessão até a conectividade/autenticação voltar.
+- O Kiro IDE foi instalado e aberto com a pasta `transfer-api`.
+- A conversa do AI-DLC no Kiro registrou Requirements e Design aprovados. A Implementation foi gerada e depois revisada para corrigir conflitos Spring e a chamada assíncrona.
+- A suíte Maven foi executada: 19 testes, sem falhas ou erros. A aprovação final da Implementation pela usuária no Kiro ainda precisa ser registrada.
+- O guia/anexo citado no enunciado não foi encontrado nos documentos pesquisados.
+- O repositório público existe em `https://github.com/jejessica/transfer-api`. As alterações atuais de Implementation e os registros atualizados ainda precisam ser commitados/enviados.
 - A conferência em janela anônima sem login e a colagem da URL na tarefa ainda não foram confirmadas.
 
 ## Próxima ação
 
-Consulte `aidlc/EXECUTION.md`. Para completar fielmente a atividade, é necessário disponibilizar o Kiro e o guia, executar o fluxo e registrar os artefatos reais; depois, enviar as atualizações ao GitHub, conferir em janela anônima e colar a URL na tarefa.
+Consulte `aidlc/EXECUTION.md`. Registre a aprovação final da Implementation no Kiro, envie as atualizações ao GitHub, confira em janela anônima e cole a URL na tarefa da atividade.

@@ -1,3 +1,3 @@
-# AI-DLC — registro do fluxo
+# AI-DLC — Implementation
 
-Atualize este diretório após executar `/aidlc` no Kiro. Preserve perguntas, respostas, decisões e aprovações reais geradas pelo fluxo. Os arquivos marcados como rascunho não representam aprovação.
+O registro da implementação e da verificação está em [implementation.md](implementation.md). O código da API está em `src/`; os arquivos antigos do protótipo foram removidos após a fase Kiro porque duplicavam componentes Spring e impediam a inicialização correta.
